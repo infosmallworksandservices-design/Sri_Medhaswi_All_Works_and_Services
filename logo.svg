@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" fill="none" role="img" aria-labelledby="logoTitle">
+  <title id="logoTitle">Sri Medhaswi All Works and Services</title>
+  <defs>
+    <linearGradient id="logoBg" x1="4" y1="4" x2="68" y2="68" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0b1f3a"/>
+      <stop offset="1" stop-color="#1a4a7c"/>
+    </linearGradient>
+    <linearGradient id="logoAccent" x1="12" y1="12" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffb347"/>
+      <stop offset="1" stop-color="#ff6600"/>
+    </linearGradient>
+    <filter id="logoDrop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#061018" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+  <rect x="4" y="4" width="64" height="64" rx="17" fill="url(#logoBg)" filter="url(#logoDrop)"/>
+  <!-- Subtle ring -->
+  <rect x="6.5" y="6.5" width="59" height="59" rx="15" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+  <!-- House (home services) -->
+  <path
+    d="M36 17 54 31.5V54H18V31.5L36 17Z"
+    fill="#f8fafc"
+    stroke="#e2e8f0"
+    stroke-width="1.1"
+    stroke-linejoin="round"
+  />
+  <path d="M36 21.5 22 33.2V51h28V33.2L36 21.5Z" fill="#ffffff"/>
+  <!-- Windows -->
+  <rect x="25" y="34" width="8" height="7" rx="1.2" fill="#93c5fd" opacity="0.85"/>
+  <rect x="39" y="34" width="8" height="7" rx="1.2" fill="#93c5fd" opacity="0.85"/>
+  <!-- Door -->
+  <rect x="30.5" y="40" width="11" height="11" rx="1.5" fill="url(#logoBg)" opacity="0.88"/>
+  <!-- M mark (Medhaswi / Sri Medhaswi) -->
+  <path d="M28 26h4.2l3.8 7 3.8-7H44l-6.2 12h-3.6L28 26Z" fill="url(#logoAccent)"/>
+  <!-- Service spark -->
+  <path
+    d="M48 20 49.5 24 54 24.8 49.5 25.6 48 30 46.5 25.6 42 24.8 46.5 24 48 20Z"
+    fill="url(#logoAccent)"
+    opacity="0.95"
+  />
+</svg>
